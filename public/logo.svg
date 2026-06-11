@@ -1,0 +1,14 @@
+<svg width="192" height="192" viewBox="0 0 192 192" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Promptzeno logo">
+  <rect width="192" height="192" rx="48" fill="#070B14"/>
+  <path d="M50 58C50 50.268 56.268 44 64 44H132C139.732 44 146 50.268 146 58V68C146 75.732 139.732 82 132 82H93.25L142.05 122.45C145.324 125.163 147.221 129.194 147.221 133.446C147.221 141.43 140.75 147.9 132.767 147.9H60.7C52.968 147.9 46.7 141.632 46.7 133.9V124.7C46.7 116.968 52.968 110.7 60.7 110.7H99.15L50.9 70.65C47.682 67.978 45.821 64.012 45.821 59.828C45.821 58.826 47.202 58 50 58Z" fill="url(#paint0_linear)"/>
+  <path d="M64 58H132V68H64L128.85 121.75C132.21 124.535 130.24 130 125.875 130H60.7V120.7H123.2L58.45 67C55.08 64.205 57.057 58 61.434 58H64Z" fill="#07111D"/>
+  <path d="M54 48L60 34L66 48L80 54L66 60L60 74L54 60L40 54L54 48Z" fill="#00D4FF"/>
+  <path d="M139 130L144 118L149 130L161 135L149 140L144 152L139 140L127 135L139 130Z" fill="#00E08A"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="42" y1="44" x2="155" y2="146" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00D4FF"/>
+      <stop offset="0.48" stop-color="#6D5DFC"/>
+      <stop offset="1" stop-color="#00E08A"/>
+    </linearGradient>
+  </defs>
+</svg>
